@@ -3,6 +3,8 @@
 !.gitignore
 !.gitattributes
 !README.md
+!/assets/
+!/assets/*.png
 !main.js
 !manifest.json
 !styles.css

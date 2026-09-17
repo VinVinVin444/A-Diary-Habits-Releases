@@ -2,6 +2,28 @@
 
 把习惯打卡、日记记录、话题标签与每日复盘集中在一个 Obsidian 主页中的个人记录插件。
 
+## 界面预览
+
+### 亮色主题
+
+<p align="center">
+  <img src="assets/a-diary-habits-light-1.png" alt="A-Diary-Habits 亮色主题界面一" width="49%">
+  <img src="assets/a-diary-habits-light-2.png" alt="A-Diary-Habits 亮色主题界面二" width="49%">
+</p>
+
+### 暗色主题
+
+<p align="center">
+  <img src="assets/a-diary-habits-dark-1.png" alt="A-Diary-Habits 暗色主题界面一" width="49%">
+  <img src="assets/a-diary-habits-dark-2.png" alt="A-Diary-Habits 暗色主题界面二" width="49%">
+</p>
+
+### 小岛主题
+
+<p align="center">
+  <img src="assets/a-diary-habits-island.png" alt="A-Diary-Habits 小岛主题界面" width="100%">
+</p>
+
 ## 主要功能
 
 - 按日视图或周视图记录习惯次数与备注，并提供习惯管理和统计。
