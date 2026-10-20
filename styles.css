@@ -6520,7 +6520,7 @@ details.a-diary-habits__manager-group:not([open]) > :not(summary) {
   place-items: center;
   width: min(96px, 100%);
   aspect-ratio: 1;
-  margin: 0 auto;
+  margin: 14px auto 0;
   padding: 10px;
   border-radius: 50%;
   background: conic-gradient(
@@ -6897,15 +6897,10 @@ details.a-diary-habits__manager-group:not([open]) > :not(summary) {
 
 [data-vin-bottom-toolbar-host="a-diary-habits"] .dashboard-home__scroll-toolbar.has-plugin-launcher {
   overflow: visible;
-  transform: translateX(calc(-50% + 27px));
 }
 
 [data-vin-bottom-toolbar-host="a-diary-habits"] .dashboard-home__scroll-toolbar.has-theme-launcher {
   overflow: visible;
-}
-
-[data-vin-bottom-toolbar-host="a-diary-habits"] .dashboard-home__scroll-toolbar.has-plugin-launcher.has-theme-launcher {
-  transform: translateX(-50%);
 }
 
 [data-vin-bottom-toolbar-host="a-diary-habits"] .dashboard-home__theme-launcher {
@@ -7045,6 +7040,13 @@ details.a-diary-habits__manager-group:not([open]) > :not(summary) {
 
 [data-vin-bottom-toolbar-host="a-diary-habits"] .dashboard-home__plugin-launcher:hover .dashboard-home__plugin-launcher-menu,
 [data-vin-bottom-toolbar-host="a-diary-habits"] .dashboard-home__plugin-launcher:focus-within .dashboard-home__plugin-launcher-menu {
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+[data-vin-bottom-toolbar-host="a-diary-habits"] .dashboard-home__theme-launcher.is-click-open .dashboard-home__theme-launcher-menu,
+[data-vin-bottom-toolbar-host="a-diary-habits"] .dashboard-home__plugin-launcher.is-click-open .dashboard-home__plugin-launcher-menu {
   visibility: visible;
   opacity: 1;
   pointer-events: auto;
@@ -7707,6 +7709,49 @@ details.a-diary-habits__manager-group:not([open]) > :not(summary) {
     bottom: -8px;
     left: 0;
     height: 8px;
+  }
+}
+
+/* BottomScrollToolbar v2.1.13: ultrawide viewport hit testing. */
+@media (min-width: 1200px) and (min-aspect-ratio: 21/9) {
+  [data-vin-bottom-toolbar-host="a-diary-habits"] .dashboard-home__scroll-toolbar,
+  [data-vin-bottom-toolbar-host="a-diary-habits"] .dashboard-home__scroll-toolbar.is-temporarily-hidden {
+    left: 0 !important;
+    right: 0 !important;
+    width: max-content;
+    margin-inline: auto;
+    transform: none !important;
+    transition-property: opacity;
+  }
+
+  [data-vin-bottom-toolbar-host="a-diary-habits"] .dashboard-home__theme-launcher-menu,
+  [data-vin-bottom-toolbar-host="a-diary-habits"] .dashboard-home__plugin-launcher-menu {
+    right: auto;
+    left: -6px;
+    transform: none !important;
+  }
+
+  [data-vin-bottom-toolbar-host="a-diary-habits"] .a-diary-habits__bottom-toolbar-host {
+    contain: none !important;
+  }
+
+  [data-vin-bottom-toolbar-host="a-diary-habits"] .dashboard-home__theme-launcher.is-click-open .dashboard-home__theme-launcher-menu,
+  [data-vin-bottom-toolbar-host="a-diary-habits"] .dashboard-home__plugin-launcher.is-click-open .dashboard-home__plugin-launcher-menu {
+    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  [data-vin-bottom-toolbar-host="a-diary-habits"] :is(
+    .dashboard-home__theme-launcher,
+    .dashboard-home__plugin-launcher
+  ):is(:hover, :focus-within):not(.is-click-open) :is(
+    .dashboard-home__theme-launcher-menu,
+    .dashboard-home__plugin-launcher-menu
+  ) {
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
   }
 }
 
@@ -9502,6 +9547,21 @@ details.a-diary-habits__manager-group:not([open]) > :not(summary) {
 .a-diary-habits .a-diary-habits__license-note {
   text-align: center;
   color: var(--text-muted);
+}
+
+.a-diary-habits .a-diary-habits__license-purchase-link {
+  display: block;
+  width: fit-content;
+  margin: 0 auto;
+  font-weight: 700;
+  text-align: center;
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+.a-diary-habits .a-diary-habits__license-purchase-link:hover {
+  color: var(--link-color-hover);
+  text-decoration: underline;
 }
 
 .a-diary-habits .a-diary-habits__license-actions {
